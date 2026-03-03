@@ -1,7 +1,7 @@
 
 const books = require("../models/bookModel");
 //payemnet
-const stripe = require('stripe')('sk_test_51T5fuI0Rz687Ars3YL4Kjw1bLGcrhKzwE5kR08jN9JivB2QEK5Y3TUUbk2HiJQ31OKEkZyUkubVeLvVpEtRFO4To00jLJd3Z0w');
+const stripe = require('stripe')(process.env.stripeSK);
 // add book
 exports.addBookController = async (req, res) => {
     console.log(`Inside Add Book  Controller`);
